@@ -1,4 +1,4 @@
-# Hello is it me you're looking for
+# Hello, is it me you're looking for
 
 Who I am and what I do
 
